@@ -26,7 +26,8 @@ The dashboard consists of two main sections:
 
 ### 1. İlkin Analiz
 
-[Sales-page-1.png]
+![Sales Dashboard](Sales-page-1.png)
+
 This page provides a general overview of the dataset and highlights the main analytical indicators.
 
 Key objectives:
