@@ -39,7 +39,7 @@ Key objectives:
 
 ### 2. Regional Analiz
 
-[Sales-page-1.png]
+![Sales-page2](./Sales-page2.png)
 This page focuses on geographical analysis and comparison between different regions.
 
 Key objectives:
