@@ -26,7 +26,7 @@ The dashboard consists of two main sections:
 
 ### 1. İlkin Analiz
 
-
+[Sales-page-1.png]
 This page provides a general overview of the dataset and highlights the main analytical indicators.
 
 Key objectives:
@@ -38,6 +38,7 @@ Key objectives:
 
 ### 2. Regional Analiz
 
+[Sales-page-1.png]
 This page focuses on geographical analysis and comparison between different regions.
 
 Key objectives:
